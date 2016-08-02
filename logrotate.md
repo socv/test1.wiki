@@ -19,7 +19,7 @@ delaycompress
 
 ### 権限
 
-syslog などは
+syslog などはだいたいこんな感じ
 
 ```
 create 640 root {ログ読み込み許可用のグループ名}
